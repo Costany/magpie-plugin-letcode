@@ -1,0 +1,29 @@
+{
+  "name": "magpie-plugin-letcode",
+  "version": "0.1.0",
+  "description": "Magpie agent plugin for letcode",
+  "type": "module",
+  "files": [
+    "letcode.agent.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-agent",
+    "letcode",
+    "llm-gateway"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Costany/magpie-plugin-letcode.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "magpie": {
+    "agent": "./letcode.agent.js",
+    "icon": "https://raw.githubusercontent.com/letr007/letcode/main/web/public/icon.svg"
+  }
+}
